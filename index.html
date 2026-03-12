@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vancouver's Best Studies</title>
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="app-header">
+        <div>
+          <h1>Vancouver's Best Studies</h1>
+          <p>
+            A cozy map guide to Vancouver cafes that are good for studying and
+            working.
+          </p>
+        </div>
+        <div id="statusMessage" class="status-message" role="status" aria-live="polite"></div>
+      </header>
+
+      <main class="app-content">
+        <aside class="sidebar">
+          <section class="panel">
+            <h2>Filters</h2>
+            <div class="filter-group">
+              <label class="filter-row accessibility-row" for="disabilityParkingFilter">
+                <input id="disabilityParkingFilter" type="checkbox" />
+                <span class="legend-dot legend-dot-disability"></span>
+                <span>Disability parking nearby</span>
+              </label>
+
+              <label class="filter-row accessibility-row" for="parkingMeterFilter">
+                <input id="parkingMeterFilter" type="checkbox" />
+                <span class="legend-dot legend-dot-meter"></span>
+                <span>Parking meter nearby</span>
+              </label>
+
+              <label class="filter-row accessibility-row" for="transitAccessFilter">
+                <input id="transitAccessFilter" type="checkbox" />
+                <span class="legend-dot legend-dot-transit"></span>
+                <span>Rapid transit nearby</span>
+              </label>
+            </div>
+
+            <div class="basemap-row">
+              <label for="basemapModeSelect">Map style</label>
+              <select id="basemapModeSelect">
+                <option value="topographic">Topographic</option>
+                <option value="satellite">Satellite</option>
+                <option value="hybrid">Hybrid</option>
+                <option value="traffic">Traffic-style</option>
+              </select>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h2>Cafe Details</h2>
+            <div id="selectedCafeCard" class="cafe-card">
+              <p class="empty-card-message">Click a cafe marker to see details.</p>
+            </div>
+          </section>
+        </aside>
+
+        <section class="map-panel">
+          <arcgis-map
+            id="mapEl"
+            basemap="topo-vector"
+            center="-123.1207,49.2827"
+            zoom="12"
+          >
+            <arcgis-zoom position="top-left"></arcgis-zoom>
+          </arcgis-map>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

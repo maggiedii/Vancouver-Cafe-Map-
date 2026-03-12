@@ -1,0 +1,134 @@
+[
+  {
+    "id": "Yaletown - Roundhouse",
+    "name_or_label": "Yaletown - Roundhouse",
+    "latitude": 49.2743622548375,
+    "longitude": -123.1218903777964
+  },
+  {
+    "id": "Langara - 49th Avenue",
+    "name_or_label": "Langara - 49th Avenue",
+    "latitude": 49.22638691960162,
+    "longitude": -123.11632486084643
+  },
+  {
+    "id": "Nanaimo",
+    "name_or_label": "Nanaimo",
+    "latitude": 49.248272210616825,
+    "longitude": -123.05587151633279
+  },
+  {
+    "id": "Stadium - Chinatown",
+    "name_or_label": "Stadium - Chinatown",
+    "latitude": 49.279441691877636,
+    "longitude": -123.10956479630316
+  },
+  {
+    "id": "29th Avenue",
+    "name_or_label": "29th Avenue",
+    "latitude": 49.24424259217731,
+    "longitude": -123.04594067398634
+  },
+  {
+    "id": "King Edward",
+    "name_or_label": "King Edward",
+    "latitude": 49.24912287838039,
+    "longitude": -123.11533610484715
+  },
+  {
+    "id": "Burrard",
+    "name_or_label": "Burrard",
+    "latitude": 49.28586014917365,
+    "longitude": -123.11997233644202
+  },
+  {
+    "id": "Granville",
+    "name_or_label": "Granville",
+    "latitude": 49.28363768680059,
+    "longitude": -123.11640402719512
+  },
+  {
+    "id": "Rupert",
+    "name_or_label": "Rupert",
+    "latitude": 49.26076477791514,
+    "longitude": -123.03282383181416
+  },
+  {
+    "id": "Renfrew",
+    "name_or_label": "Renfrew",
+    "latitude": 49.25889291082948,
+    "longitude": -123.04530845874768
+  },
+  {
+    "id": "Commercial - Broadway",
+    "name_or_label": "Commercial - Broadway",
+    "latitude": 49.26293626736842,
+    "longitude": -123.06845389883729
+  },
+  {
+    "id": "Vancouver City Center",
+    "name_or_label": "Vancouver City Center",
+    "latitude": 49.28173470745285,
+    "longitude": -123.11928408921445
+  },
+  {
+    "id": "Commercial - Broadway",
+    "name_or_label": "Commercial - Broadway",
+    "latitude": 49.26181784640944,
+    "longitude": -123.0690994031622
+  },
+  {
+    "id": "Waterfront",
+    "name_or_label": "Waterfront",
+    "latitude": 49.286075484422376,
+    "longitude": -123.11173815504947
+  },
+  {
+    "id": "VCC - Clark",
+    "name_or_label": "VCC - Clark",
+    "latitude": 49.2657831984991,
+    "longitude": -123.07896225243121
+  },
+  {
+    "id": "Olympic Village",
+    "name_or_label": "Olympic Village",
+    "latitude": 49.26634023249435,
+    "longitude": -123.11519667899394
+  },
+  {
+    "id": "Broadway - City Hall",
+    "name_or_label": "Broadway - City Hall",
+    "latitude": 49.262773467883484,
+    "longitude": -123.11478218139136
+  },
+  {
+    "id": "Marine Drive",
+    "name_or_label": "Marine Drive",
+    "latitude": 49.20954787392407,
+    "longitude": -123.11707077626738
+  },
+  {
+    "id": "Main Street - Science World",
+    "name_or_label": "Main Street - Science World",
+    "latitude": 49.27317791187965,
+    "longitude": -123.10060690768856
+  },
+  {
+    "id": "Joyce - Collingwood",
+    "name_or_label": "Joyce - Collingwood",
+    "latitude": 49.23839380523484,
+    "longitude": -123.03180671710777
+  },
+  {
+    "id": "Waterfront",
+    "name_or_label": "Waterfront",
+    "latitude": 49.28566576739238,
+    "longitude": -123.1133392689008
+  },
+  {
+    "id": "Oakridge - 41st Avenue",
+    "name_or_label": "Oakridge - 41st Avenue",
+    "latitude": 49.23346681076931,
+    "longitude": -123.11604067532821
+  }
+]

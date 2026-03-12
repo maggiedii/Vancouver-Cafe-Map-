@@ -1,0 +1,896 @@
+[
+  {
+    "id": "West Side  5400 Balsam St",
+    "name_or_label": "West Side  5400 Balsam St",
+    "latitude": 49.23678,
+    "longitude": -123.161317
+  },
+  {
+    "id": "East Side  5800 Balsam St",
+    "name_or_label": "East Side  5800 Balsam St",
+    "latitude": 49.233618,
+    "longitude": -123.161351
+  },
+  {
+    "id": "West Side  5300 Yew St",
+    "name_or_label": "West Side  5300 Yew St",
+    "latitude": 49.237811,
+    "longitude": -123.158484
+  },
+  {
+    "id": "West Side  2500 Main St",
+    "name_or_label": "West Side  2500 Main St",
+    "latitude": 49.262189,
+    "longitude": -123.101146
+  },
+  {
+    "id": "South Side 2400 W 41st Av",
+    "name_or_label": "South Side 2400 W 41st Av",
+    "latitude": 49.234602,
+    "longitude": -123.161686
+  },
+  {
+    "id": "West Side  700 Broughton St",
+    "name_or_label": "West Side  700 Broughton St",
+    "latitude": 49.288055,
+    "longitude": -123.129796
+  },
+  {
+    "id": "East Side  5600 Victoria Drive",
+    "name_or_label": "East Side  5600 Victoria Drive",
+    "latitude": 49.233088,
+    "longitude": -123.065429
+  },
+  {
+    "id": "North Side 1400 W 15th Av",
+    "name_or_label": "North Side 1400 W 15th Av",
+    "latitude": 49.258014,
+    "longitude": -123.138394
+  },
+  {
+    "id": "South Side 1500 W 10th Av",
+    "name_or_label": "South Side 1500 W 10th Av",
+    "latitude": 49.262601,
+    "longitude": -123.139167
+  },
+  {
+    "id": "South Side 1500 W 7th Av",
+    "name_or_label": "South Side 1500 W 7th Av",
+    "latitude": 49.265324,
+    "longitude": -123.138925
+  },
+  {
+    "id": "West Side  1000 Cambie St",
+    "name_or_label": "West Side  1000 Cambie St",
+    "latitude": 49.274782,
+    "longitude": -123.119352
+  },
+  {
+    "id": "North Side 2500 W Broadway",
+    "name_or_label": "North Side 2500 W Broadway",
+    "latitude": 49.26406,
+    "longitude": -123.162689
+  },
+  {
+    "id": "East Side  5500 Cambie St",
+    "name_or_label": "East Side  5500 Cambie St",
+    "latitude": 49.234632,
+    "longitude": -123.115941
+  },
+  {
+    "id": "South Side 1600 Davie St",
+    "name_or_label": "South Side 1600 Davie St",
+    "latitude": 49.286125,
+    "longitude": -123.140115
+  },
+  {
+    "id": "South Side 3600 W 29th Av",
+    "name_or_label": "South Side 3600 W 29th Av",
+    "latitude": 49.246111,
+    "longitude": -123.185517
+  },
+  {
+    "id": "West Side  1100 Homer St",
+    "name_or_label": "West Side  1100 Homer St",
+    "latitude": 49.276219,
+    "longitude": -123.121942
+  },
+  {
+    "id": "West Side  5600 Yew St",
+    "name_or_label": "West Side  5600 Yew St",
+    "latitude": 49.234769,
+    "longitude": -123.157828
+  },
+  {
+    "id": "West Side  1200 Raymur Av",
+    "name_or_label": "West Side  1200 Raymur Av",
+    "latitude": 49.274061,
+    "longitude": -123.082866
+  },
+  {
+    "id": "East Side  5800 Cambie St",
+    "name_or_label": "East Side  5800 Cambie St",
+    "latitude": 49.231757,
+    "longitude": -123.116032
+  },
+  {
+    "id": "North Side 2100 Eddington Drive",
+    "name_or_label": "North Side 2100 Eddington Drive",
+    "latitude": 49.247023,
+    "longitude": -123.155742
+  },
+  {
+    "id": "South Side 100 Alexander St",
+    "name_or_label": "South Side 100 Alexander St",
+    "latitude": 49.283801,
+    "longitude": -123.101803
+  },
+  {
+    "id": "North Side 0 Athletes Way",
+    "name_or_label": "North Side 0 Athletes Way",
+    "latitude": 49.271571,
+    "longitude": -123.10559
+  },
+  {
+    "id": "East Side  1100 Homer St",
+    "name_or_label": "East Side  1100 Homer St",
+    "latitude": 49.2753257,
+    "longitude": -123.123063
+  },
+  {
+    "id": "South Side 100 W Cordova St",
+    "name_or_label": "South Side 100 W Cordova St",
+    "latitude": 49.2831648,
+    "longitude": -123.108411
+  },
+  {
+    "id": "East Side  400 Moberly Road",
+    "name_or_label": "East Side  400 Moberly Road",
+    "latitude": 49.2687208,
+    "longitude": -123.118021
+  },
+  {
+    "id": "South Side 500 Terminal Av",
+    "name_or_label": "South Side 500 Terminal Av",
+    "latitude": 49.27149,
+    "longitude": -123.093077
+  },
+  {
+    "id": "North Side 200 E Cordova St",
+    "name_or_label": "North Side 200 E Cordova St",
+    "latitude": 49.28233,
+    "longitude": -123.099266
+  },
+  {
+    "id": "West Side  6400 Fraser St",
+    "name_or_label": "West Side  6400 Fraser St",
+    "latitude": 49.226377,
+    "longitude": -123.090857
+  },
+  {
+    "id": "South Side 1800 W 1st Av",
+    "name_or_label": "South Side 1800 W 1st Av",
+    "latitude": 49.270643,
+    "longitude": -123.147652
+  },
+  {
+    "id": "South Side 3500 W 27th Av",
+    "name_or_label": "South Side 3500 W 27th Av",
+    "latitude": 49.248042,
+    "longitude": -123.184918
+  },
+  {
+    "id": "North Side 400 W 5th Av",
+    "name_or_label": "North Side 400 W 5th Av",
+    "latitude": 49.266698,
+    "longitude": -123.113895
+  },
+  {
+    "id": "South Side 4300 W 6th Av",
+    "name_or_label": "South Side 4300 W 6th Av",
+    "latitude": 49.267183,
+    "longitude": -123.205585
+  },
+  {
+    "id": "West Side  2500 Discovery St",
+    "name_or_label": "West Side  2500 Discovery St",
+    "latitude": 49.263926,
+    "longitude": -123.203083
+  },
+  {
+    "id": "East Side  2600 Laurel St",
+    "name_or_label": "East Side  2600 Laurel St",
+    "latitude": 49.262211,
+    "longitude": -123.125323
+  },
+  {
+    "id": "North Side 800 W 10th Av",
+    "name_or_label": "North Side 800 W 10th Av",
+    "latitude": 49.262425,
+    "longitude": -123.123158
+  },
+  {
+    "id": "North Side 700 W 10th Av",
+    "name_or_label": "North Side 700 W 10th Av",
+    "latitude": 49.262383,
+    "longitude": -123.121105
+  },
+  {
+    "id": "North Side 700 W 10th Av",
+    "name_or_label": "North Side 700 W 10th Av",
+    "latitude": 49.262381,
+    "longitude": -123.121027
+  },
+  {
+    "id": "South Side 1700 W 3rd Av",
+    "name_or_label": "South Side 1700 W 3rd Av",
+    "latitude": 49.268868,
+    "longitude": -123.145152
+  },
+  {
+    "id": "North Side 0 Expo Blvd",
+    "name_or_label": "North Side 0 Expo Blvd",
+    "latitude": 49.277668,
+    "longitude": -123.103759
+  },
+  {
+    "id": "East Side  5400 Cecil St",
+    "name_or_label": "East Side  5400 Cecil St",
+    "latitude": 49.234804,
+    "longitude": -123.036664
+  },
+  {
+    "id": "West Side  5700 St. Margarets St",
+    "name_or_label": "West Side  5700 St. Margarets St",
+    "latitude": 49.232586,
+    "longitude": -123.056619
+  },
+  {
+    "id": "East Side  2000 Trimble St",
+    "name_or_label": "East Side  2000 Trimble St",
+    "latitude": 49.268228,
+    "longitude": -123.205899
+  },
+  {
+    "id": "South Side 1400 W 73rd Av",
+    "name_or_label": "South Side 1400 W 73rd Av",
+    "latitude": 49.2051,
+    "longitude": -123.138078
+  },
+  {
+    "id": "East Side  300 Kootenay St",
+    "name_or_label": "East Side  300 Kootenay St",
+    "latitude": 49.281683,
+    "longitude": -123.025634
+  },
+  {
+    "id": "East Side  400 Kaslo St",
+    "name_or_label": "East Side  400 Kaslo St",
+    "latitude": 49.280779,
+    "longitude": -123.046625
+  },
+  {
+    "id": "South Side 200 W 5th Av",
+    "name_or_label": "South Side 200 W 5th Av",
+    "latitude": 49.266553,
+    "longitude": -123.110419
+  },
+  {
+    "id": "South Side 2400 Grant St",
+    "name_or_label": "South Side 2400 Grant St",
+    "latitude": 49.2713212,
+    "longitude": -123.0563191
+  },
+  {
+    "id": "East Side  2300 Quebec St",
+    "name_or_label": "East Side  2300 Quebec St",
+    "latitude": 49.264284,
+    "longitude": -123.102859
+  },
+  {
+    "id": "East Side  1700 Columbia St",
+    "name_or_label": "East Side  1700 Columbia St",
+    "latitude": 49.2699085,
+    "longitude": -123.1093682
+  },
+  {
+    "id": "East Side  900 Homer St",
+    "name_or_label": "East Side  900 Homer St",
+    "latitude": 49.2774447,
+    "longitude": -123.1198857
+  },
+  {
+    "id": "West Side  5200 McKinnon St",
+    "name_or_label": "West Side  5200 McKinnon St",
+    "latitude": 49.236322,
+    "longitude": -123.036621
+  },
+  {
+    "id": "North Side 2700 W 15th Av",
+    "name_or_label": "North Side 2700 W 15th Av",
+    "latitude": 49.258685,
+    "longitude": -123.167458
+  },
+  {
+    "id": "East Side  1800 Dunbar St",
+    "name_or_label": "East Side  1800 Dunbar St",
+    "latitude": 49.269632,
+    "longitude": -123.183573
+  },
+  {
+    "id": "North Side 1200 Pacific St",
+    "name_or_label": "North Side 1200 Pacific St",
+    "latitude": 49.279926,
+    "longitude": -123.13686
+  },
+  {
+    "id": "South Side 1700 Parker St",
+    "name_or_label": "South Side 1700 Parker St",
+    "latitude": 49.27573,
+    "longitude": -123.069265
+  },
+  {
+    "id": "East Side  4200 Main St",
+    "name_or_label": "East Side  4200 Main St",
+    "latitude": 49.247102,
+    "longitude": -123.101067
+  },
+  {
+    "id": "East Side  1900 Commercial Drive",
+    "name_or_label": "East Side  1900 Commercial Drive",
+    "latitude": 49.267647,
+    "longitude": -123.069548
+  },
+  {
+    "id": "North Side 200 E Georgia St",
+    "name_or_label": "North Side 200 E Georgia St",
+    "latitude": 49.278593,
+    "longitude": -123.097886
+  },
+  {
+    "id": "West Side  1000 Bidwell St",
+    "name_or_label": "West Side  1000 Bidwell St",
+    "latitude": 49.28796,
+    "longitude": -123.137738
+  },
+  {
+    "id": "South Side 1800 Barclay St",
+    "name_or_label": "South Side 1800 Barclay St",
+    "latitude": 49.290176,
+    "longitude": -123.1378
+  },
+  {
+    "id": "West Side  400 Slocan St",
+    "name_or_label": "West Side  400 Slocan St",
+    "latitude": 49.280955,
+    "longitude": -123.049416
+  },
+  {
+    "id": "South Side 3000 W Broadway",
+    "name_or_label": "South Side 3000 W Broadway",
+    "latitude": 49.264087,
+    "longitude": -123.173047
+  },
+  {
+    "id": "East Side  500 Richards St",
+    "name_or_label": "East Side  500 Richards St",
+    "latitude": 49.282943,
+    "longitude": -123.11344
+  },
+  {
+    "id": "North Side 3400 Crowley Drive",
+    "name_or_label": "North Side 3400 Crowley Drive",
+    "latitude": 49.237411,
+    "longitude": -123.032349
+  },
+  {
+    "id": "West Side  6100 Fraser St",
+    "name_or_label": "West Side  6100 Fraser St",
+    "latitude": 49.228809,
+    "longitude": -123.090801
+  },
+  {
+    "id": "North Side 3300 Kingsway",
+    "name_or_label": "North Side 3300 Kingsway",
+    "latitude": 49.232604,
+    "longitude": -123.032633
+  },
+  {
+    "id": "North Side 2500 Kingsway",
+    "name_or_label": "North Side 2500 Kingsway",
+    "latitude": 49.239503,
+    "longitude": -123.052684
+  },
+  {
+    "id": "East Side  3400 Cambie St",
+    "name_or_label": "East Side  3400 Cambie St",
+    "latitude": 49.254719,
+    "longitude": -123.115047
+  },
+  {
+    "id": "North Side 3600 Kingsway",
+    "name_or_label": "North Side 3600 Kingsway",
+    "latitude": 49.232311,
+    "longitude": -123.025618
+  },
+  {
+    "id": "West Side  400 Lillooet St",
+    "name_or_label": "West Side  400 Lillooet St",
+    "latitude": 49.280856,
+    "longitude": -123.038911
+  },
+  {
+    "id": "North Side 1400 W Hastings St",
+    "name_or_label": "North Side 1400 W Hastings St",
+    "latitude": 49.290416,
+    "longitude": -123.128025
+  },
+  {
+    "id": "East Side  1100 Burrard St",
+    "name_or_label": "East Side  1100 Burrard St",
+    "latitude": 49.279453,
+    "longitude": -123.128447
+  },
+  {
+    "id": "South Side 2200 W Broadway",
+    "name_or_label": "South Side 2200 W Broadway",
+    "latitude": 49.263808,
+    "longitude": -123.157142
+  },
+  {
+    "id": "South Side 100 E 13th Av",
+    "name_or_label": "South Side 100 E 13th Av",
+    "latitude": 49.259286,
+    "longitude": -123.101613
+  },
+  {
+    "id": "North Side 3100 New Brighton Road",
+    "name_or_label": "North Side 3100 New Brighton Road",
+    "latitude": 49.289483,
+    "longitude": -123.039382
+  },
+  {
+    "id": "West Side  2200 Commercial Drive",
+    "name_or_label": "West Side  2200 Commercial Drive",
+    "latitude": 49.264713,
+    "longitude": -123.069818
+  },
+  {
+    "id": "West Side  1500 Granville St",
+    "name_or_label": "West Side  1500 Granville St",
+    "latitude": 49.27381,
+    "longitude": -123.13145
+  },
+  {
+    "id": "South Side 1600 W 1st Av",
+    "name_or_label": "South Side 1600 W 1st Av",
+    "latitude": 49.270577,
+    "longitude": -123.142926
+  },
+  {
+    "id": "South Side 1100 Hornby St",
+    "name_or_label": "South Side 1100 Hornby St",
+    "latitude": 49.278592,
+    "longitude": -123.127877
+  },
+  {
+    "id": "West Side  3300 Fraser St",
+    "name_or_label": "West Side  3300 Fraser St",
+    "latitude": 49.255393,
+    "longitude": -123.090004
+  },
+  {
+    "id": "West Side  6000 Fraser St",
+    "name_or_label": "West Side  6000 Fraser St",
+    "latitude": 49.229961,
+    "longitude": -123.09074
+  },
+  {
+    "id": "South Side 3500 W 4th Av",
+    "name_or_label": "South Side 3500 W 4th Av",
+    "latitude": 49.268521,
+    "longitude": -123.18339
+  },
+  {
+    "id": "South Side 1600 W 6th Av",
+    "name_or_label": "South Side 1600 W 6th Av",
+    "latitude": 49.26622,
+    "longitude": -123.143048
+  },
+  {
+    "id": "North Side 4500 W 10th Av",
+    "name_or_label": "North Side 4500 W 10th Av",
+    "latitude": 49.26393,
+    "longitude": -123.211583
+  },
+  {
+    "id": "North Side 700 W 10th Av",
+    "name_or_label": "North Side 700 W 10th Av",
+    "latitude": 49.262384,
+    "longitude": -123.121193
+  },
+  {
+    "id": "North Side 600 W 10th Av",
+    "name_or_label": "North Side 600 W 10th Av",
+    "latitude": 49.262334,
+    "longitude": -123.118307
+  },
+  {
+    "id": "West Side  1500 Granville St",
+    "name_or_label": "West Side  1500 Granville St",
+    "latitude": 49.273831,
+    "longitude": -123.131423
+  },
+  {
+    "id": "East Side  2600 Laurel St",
+    "name_or_label": "East Side  2600 Laurel St",
+    "latitude": 49.262158,
+    "longitude": -123.125323
+  },
+  {
+    "id": "North Side 800 W 10th Av",
+    "name_or_label": "North Side 800 W 10th Av",
+    "latitude": 49.262425,
+    "longitude": -123.122888
+  },
+  {
+    "id": "North Side 1100 Kingsway",
+    "name_or_label": "North Side 1100 Kingsway",
+    "latitude": 49.25272,
+    "longitude": -123.081036
+  },
+  {
+    "id": "North Side 100 Drake St",
+    "name_or_label": "North Side 100 Drake St",
+    "latitude": 49.272358,
+    "longitude": -123.121931
+  },
+  {
+    "id": "West Side  2300 Alberta St",
+    "name_or_label": "West Side  2300 Alberta St",
+    "latitude": 49.264645,
+    "longitude": -123.11098
+  },
+  {
+    "id": "East Side  2400 Willow St",
+    "name_or_label": "East Side  2400 Willow St",
+    "latitude": 49.26356,
+    "longitude": -123.121745
+  },
+  {
+    "id": "East Side  700 Richard St",
+    "name_or_label": "East Side  700 Richard St",
+    "latitude": 49.28106,
+    "longitude": -123.116388
+  },
+  {
+    "id": "West Side  1200 Bidwell St",
+    "name_or_label": "West Side  1200 Bidwell St",
+    "latitude": 49.28546,
+    "longitude": -123.141506
+  },
+  {
+    "id": "West Side  700 Howe St",
+    "name_or_label": "West Side  700 Howe St",
+    "latitude": 49.282792,
+    "longitude": -123.119766
+  },
+  {
+    "id": "South Side 900 W 8th Av",
+    "name_or_label": "South Side 900 W 8th Av",
+    "latitude": 49.264242,
+    "longitude": -123.124643
+  },
+  {
+    "id": "East Side  4100 Dunbar St",
+    "name_or_label": "East Side  4100 Dunbar St",
+    "latitude": 49.249201,
+    "longitude": -123.185101
+  },
+  {
+    "id": "South Side 2700 E Kent Av S",
+    "name_or_label": "South Side 2700 E Kent Av S",
+    "latitude": 49.2058687,
+    "longitude": -123.0515937
+  },
+  {
+    "id": "East Side  3700 Rupert St",
+    "name_or_label": "East Side  3700 Rupert St",
+    "latitude": 49.251344,
+    "longitude": -123.033709
+  },
+  {
+    "id": "West Side  8800 Boundary Rd",
+    "name_or_label": "West Side  8800 Boundary Rd",
+    "latitude": 49.2015279,
+    "longitude": -123.0235243
+  },
+  {
+    "id": "South Side 1600 W 3rd Av",
+    "name_or_label": "South Side 1600 W 3rd Av",
+    "latitude": 49.2688356,
+    "longitude": -123.1429518
+  },
+  {
+    "id": "South Side 700 E 19th Av",
+    "name_or_label": "South Side 700 E 19th Av",
+    "latitude": 49.2536856,
+    "longitude": -123.0896584
+  },
+  {
+    "id": "South Side 500 Alexander St",
+    "name_or_label": "South Side 500 Alexander St",
+    "latitude": 49.2839333,
+    "longitude": -123.0930815
+  },
+  {
+    "id": "East Side  6500 Berkeley St",
+    "name_or_label": "East Side  6500 Berkeley St",
+    "latitude": 49.2246091,
+    "longitude": -123.0576549
+  },
+  {
+    "id": "North Side 1000 Alberni St",
+    "name_or_label": "North Side 1000 Alberni St",
+    "latitude": 49.284201,
+    "longitude": -123.121927
+  },
+  {
+    "id": "South Side 1700 Grant St",
+    "name_or_label": "South Side 1700 Grant St",
+    "latitude": 49.271247,
+    "longitude": -123.069193
+  },
+  {
+    "id": "East Side  700 Hornby St",
+    "name_or_label": "East Side  700 Hornby St",
+    "latitude": 49.282925,
+    "longitude": -123.121273
+  },
+  {
+    "id": "West Side  700 Hornby St",
+    "name_or_label": "West Side  700 Hornby St",
+    "latitude": 49.282822,
+    "longitude": -123.121647
+  },
+  {
+    "id": "North Side 1600 Kitchener St",
+    "name_or_label": "North Side 1600 Kitchener St",
+    "latitude": 49.27218,
+    "longitude": -123.069865
+  },
+  {
+    "id": "South Side 100 E Pender St",
+    "name_or_label": "South Side 100 E Pender St",
+    "latitude": 49.28032,
+    "longitude": -123.101352
+  },
+  {
+    "id": "East Side  5400 Vine St",
+    "name_or_label": "East Side  5400 Vine St",
+    "latitude": 49.236842,
+    "longitude": -123.159807
+  },
+  {
+    "id": "North Side 1700 William St",
+    "name_or_label": "North Side 1700 William St",
+    "latitude": 49.27398,
+    "longitude": -123.069242
+  },
+  {
+    "id": "West Side  3900 Main St",
+    "name_or_label": "West Side  3900 Main St",
+    "latitude": 49.250122,
+    "longitude": -123.10113
+  },
+  {
+    "id": "South Side 200 E Pender St",
+    "name_or_label": "South Side 200 E Pender St",
+    "latitude": 49.280364,
+    "longitude": -123.099077
+  },
+  {
+    "id": "South Side 1900 W 4th Av",
+    "name_or_label": "South Side 1900 W 4th Av",
+    "latitude": 49.268024,
+    "longitude": -123.150095
+  },
+  {
+    "id": "South Side 1800 W 4th Av",
+    "name_or_label": "South Side 1800 W 4th Av",
+    "latitude": 49.267974,
+    "longitude": -123.14754
+  },
+  {
+    "id": "North Side 1800 Robson St",
+    "name_or_label": "North Side 1800 Robson St",
+    "latitude": 49.291635,
+    "longitude": -123.135596
+  },
+  {
+    "id": "South Side 1700 Pendrell St",
+    "name_or_label": "South Side 1700 Pendrell St",
+    "latitude": 49.287822,
+    "longitude": -123.140605
+  },
+  {
+    "id": "South Side 2600 W Broadway",
+    "name_or_label": "South Side 2600 W Broadway",
+    "latitude": 49.26394,
+    "longitude": -123.164868
+  },
+  {
+    "id": "West Side  800 Cardero St",
+    "name_or_label": "West Side  800 Cardero St",
+    "latitude": 49.289359,
+    "longitude": -123.132531
+  },
+  {
+    "id": "West Side  1200 Seymour St",
+    "name_or_label": "West Side  1200 Seymour St",
+    "latitude": 49.275622,
+    "longitude": -123.126665
+  },
+  {
+    "id": "East Side  300 Garden Drive",
+    "name_or_label": "East Side  300 Garden Drive",
+    "latitude": 49.281354,
+    "longitude": -123.057757
+  },
+  {
+    "id": "East Side  5800 Victoria Drive",
+    "name_or_label": "East Side  5800 Victoria Drive",
+    "latitude": 49.230671,
+    "longitude": -123.065496
+  },
+  {
+    "id": "East Side  6300 Fraser St",
+    "name_or_label": "East Side  6300 Fraser St",
+    "latitude": 49.226714,
+    "longitude": -123.090656
+  },
+  {
+    "id": "South Side 1800 W Broadway",
+    "name_or_label": "South Side 1800 W Broadway",
+    "latitude": 49.263619,
+    "longitude": -123.146095
+  },
+  {
+    "id": "East Side  4700 Main St",
+    "name_or_label": "East Side  4700 Main St",
+    "latitude": 49.242414,
+    "longitude": -123.101281
+  },
+  {
+    "id": "South Side 3500 W 41st Av",
+    "name_or_label": "South Side 3500 W 41st Av",
+    "latitude": 49.234625,
+    "longitude": -123.18236
+  },
+  {
+    "id": "South Side 1500 W 66th Av",
+    "name_or_label": "South Side 1500 W 66th Av",
+    "latitude": 49.211328,
+    "longitude": -123.140916
+  },
+  {
+    "id": "East Side  4200 Dunbar St",
+    "name_or_label": "East Side  4200 Dunbar St",
+    "latitude": 49.248607,
+    "longitude": -123.185092
+  },
+  {
+    "id": "West Side  1300 Hornby St",
+    "name_or_label": "West Side  1300 Hornby St",
+    "latitude": 49.2768332,
+    "longitude": -123.1306988
+  },
+  {
+    "id": "North Side 3200 W Broadway",
+    "name_or_label": "North Side 3200 W Broadway",
+    "latitude": 49.264278,
+    "longitude": -123.176211
+  },
+  {
+    "id": "South Side 100 E 14th Av",
+    "name_or_label": "South Side 100 E 14th Av",
+    "latitude": 49.25836,
+    "longitude": -123.101601
+  },
+  {
+    "id": "South Side 200 E 10th Av",
+    "name_or_label": "South Side 200 E 10th Av",
+    "latitude": 49.2619217,
+    "longitude": -123.099715
+  },
+  {
+    "id": "North Side 1100 Davie St",
+    "name_or_label": "North Side 1100 Davie St",
+    "latitude": 49.281015,
+    "longitude": -123.132059
+  },
+  {
+    "id": "South Side 0 E 8th Av",
+    "name_or_label": "South Side 0 E 8th Av",
+    "latitude": 49.26372,
+    "longitude": -123.104607
+  },
+  {
+    "id": "North Side 400 National Av",
+    "name_or_label": "North Side 400 National Av",
+    "latitude": 49.273874,
+    "longitude": -123.094023
+  },
+  {
+    "id": "North Side 500 Drake St",
+    "name_or_label": "North Side 500 Drake St",
+    "latitude": 49.275038,
+    "longitude": -123.126062
+  },
+  {
+    "id": "North Side 800 W 10th Av",
+    "name_or_label": "North Side 800 W 10th Av",
+    "latitude": 49.262428,
+    "longitude": -123.123002
+  },
+  {
+    "id": "North Side 700 W Broadway",
+    "name_or_label": "North Side 700 W Broadway",
+    "latitude": 49.263392,
+    "longitude": -123.120931
+  },
+  {
+    "id": "North Side 0 Athletes Way",
+    "name_or_label": "North Side 0 Athletes Way",
+    "latitude": 49.271571,
+    "longitude": -123.10552
+  },
+  {
+    "id": "North Side 500 Drake St",
+    "name_or_label": "North Side 500 Drake St",
+    "latitude": 49.275005,
+    "longitude": -123.125992
+  },
+  {
+    "id": "North Side 400 W 5th Av",
+    "name_or_label": "North Side 400 W 5th Av",
+    "latitude": 49.266701,
+    "longitude": -123.113817
+  },
+  {
+    "id": "East Side  1900 Yew St",
+    "name_or_label": "East Side  1900 Yew St",
+    "latitude": 49.268372,
+    "longitude": -123.155072
+  },
+  {
+    "id": "West Side  2900 Commercial Dr",
+    "name_or_label": "West Side  2900 Commercial Dr",
+    "latitude": 49.258122,
+    "longitude": -123.069968
+  },
+  {
+    "id": "East Side  300 Kamloops St",
+    "name_or_label": "East Side  300 Kamloops St",
+    "latitude": 49.28137,
+    "longitude": -123.054537
+  },
+  {
+    "id": "West Side  1200 Broughton St",
+    "name_or_label": "West Side  1200 Broughton St",
+    "latitude": 49.283301,
+    "longitude": -123.136986
+  },
+  {
+    "id": "West Side  4500 Ontario St",
+    "name_or_label": "West Side  4500 Ontario St",
+    "latitude": 49.243524,
+    "longitude": -123.10531
+  },
+  {
+    "id": "South Side 100 E Hastings St",
+    "name_or_label": "South Side 100 E Hastings St",
+    "latitude": 49.281305,
+    "longitude": -123.101969
+  }
+]

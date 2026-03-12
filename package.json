@@ -1,0 +1,20 @@
+{
+  "name": "learning-arcgis-map",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "python3 scripts/prepare_cafes_for_map.py",
+    "dev": "vite",
+    "prebuild": "python3 scripts/prepare_cafes_for_map.py",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "@arcgis/core": "^5.0.10",
+    "@arcgis/map-components": "^5.0.10"
+  }
+}
